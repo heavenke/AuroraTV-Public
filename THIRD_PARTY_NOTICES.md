@@ -84,15 +84,8 @@ MPV 0.42.0 与 FFmpeg 9.0.2、libplacebo 7.387.0、libass 0.17.5、mbedTLS 3.6.7
 
 SMB 挂载使用 SMBJ、ASN One、MBassador、SLF4J 和 Bouncy Castle。网页元数据解析使用 jsoup。相关许可与通知见 [LICENSES](LICENSES)。挂载媒体库的在线资料可来自 IMDb、豆瓣、TMDB、Wikidata 和中文维基百科。Aurora TV 使用 TMDB 资料，未经 TMDB 认证或背书。
 
-
-## 本轮新增来源与词典资料
-
-115来源中的m115算法按MIT许可参考SheltonZhu/115driver适配，原始版权与完整许可见 [115driver-MIT.txt](LICENSES/115driver-MIT.txt)。
-
-OpenCC 1.1.9词典数据遵循Apache-2.0，固定源码、原始通知及摘要见 [third-party/opencc/](third-party/opencc/)。来源图形的可编辑XML及各自归属见 [third-party/branding/](third-party/branding/)。
-
 ## 网盘协议参考
 
-115 OAuth设备授权、刷新及只读目录与播放协议对照参考 [OpenListTeam/115-sdk-go](https://github.com/OpenListTeam/115-sdk-go)，极光使用独立Kotlin实现；参考项目的Apache-2.0原文保存在[115 SDK许可](LICENSES/115-sdk-go-Apache-2.0.txt)。历史115driver Cookie实验不再随当前客户端编译，其原文继续作为历史材料保留。
+115 OAuth设备授权、刷新及只读目录与播放协议对照参考 [OpenListTeam/115-sdk-go](https://github.com/OpenListTeam/115-sdk-go)，极光使用独立Kotlin实现；参考项目的Apache-2.0原文保存在[115 SDK许可](LICENSES/115-sdk-go-Apache-2.0.txt)。
 
 迅雷、光鸭、夸克、百度和天翼的只读接入协议参考对应官方服务及 [OpenList驱动](https://github.com/OpenListTeam/OpenList/tree/main/drivers)，不包含这些驱动的Go实现、上传、删除或转存功能。网盘品牌标识仅用于来源识别，其商标与原始图形权利仍归各自所有者。
