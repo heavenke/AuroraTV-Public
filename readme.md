@@ -7,13 +7,13 @@
   界面预览 · 使用指南 · 应用下载
 </p>
 
-基于原生 Android TV 开发的聚合式媒体播放平台, 采用Material Design 3风格视觉语言, 兼容 Android TV、机顶盒、手机、平板、车机, 支持遥控器、PC键盘与触屏操作。
+基于原生 Android TV 开发的多媒体聚合播放平台, 采用Material Design 3视觉风格设计, 兼容 Android TV、机顶盒、手机、平板、车机, 支持遥控器、PC键盘与触屏操作。
 
 # 设备要求
 
 Android 5.0+，ARM64/ARM32 架构。
 
-[下载最新安装包](https://github.com/heavenke/AuroraTV-Public/releases/latest/download/AuroraTV-v1.0.13.261130-release-signed.apk) · [更新日志](CHANGELOG.md)
+[下载最新安装包](https://github.com/heavenke/AuroraTV-Public/releases/latest/download/AuroraTV-v1.0.14.261208-release-signed.apk) · [更新日志](CHANGELOG.md)
 
 ## 配置与使用教程
 
@@ -24,10 +24,10 @@ Android 5.0+，ARM64/ARM32 架构。
 ## 功能
 
 - **媒体聚合**　接入影视服务器、挂载网盘、聚合存储(OpenList)，支持多站点、二级媒体库、搜索、筛选及自定义首页分类，支持后台刮削、自带 NFO 和封面海报补全。
-- **直播观看**　M3U/TXT 混合聚合，收藏、数字选台、多线路切换，EPG节目单支持 XMLTV、DIYP、超级直播格式与台标模板。
+- **直播观看**　M3U/TXT 混合聚合，收藏、数字选台、多线路切换，EPG节目单支持 XMLTV、DIYP、超级直播格式与台标接口。
 - **快速换台**　专项适配 rtp2httpd HTTP TS/FCC，保留完整地址参数，协调输入连接和画面交接。效果依服务端 FCC 能力、网络与终端解码性能而定。[rtp2httpd](https://github.com/stackia/rtp2httpd)
-- **统一播放**　统一播放直播、回放与点播，提供自动／硬解／软解、双渲染、续播、音轨、字幕、倍速与原始比例，按来源提供的历史能力支持回放与时移。
-- **杜比视界**　支持杜比视界的设备可播放杜比视界片源。
+- **统一播放**　统一播放直播、回放与点播，提供自动／硬解／软解、双渲染、续播、音轨、字幕、倍速与原始比例，支持回放与时移(要求直播源支持回看)。
+- **杜比视界**　支持杜比视界的设备可播放杜比视界片源(*仅支持单层杜比视界)。
 - **杜比全景声**　自动识别并优先选择 Atmos 音轨。
 - **色彩映射**　支持点播 HDR10／HLG 与杜比视界转 SDR，流畅度受设备性能影响。
 - **便捷操作**　扫码或本机 WebUI 配置，手机竖屏浏览、横屏播放，支持触控手势设置、清晰焦点与操作引导，支持点播长按临时 2× 快进(可在点播设置中调整倍率)。
@@ -37,7 +37,7 @@ Android 5.0+，ARM64/ARM32 架构。
 
 - **影视服务器:**　飞牛影视、Emby、Jellyfin
 - **网盘挂载:**　夸克网盘、百度网盘、115网盘、天翼云盘、迅雷网盘、光鸭云盘
-- **兼容点播源:**　TVBox
+- **兼容点播源:**　TVBox(Json/Python)
 - **其它类型:**　OpenList、WebDav、SMB共享
 
 ## 界面
@@ -58,6 +58,7 @@ Android 5.0+，ARM64/ARM32 架构。
 - 播放器内核使用了[MPV](https://github.com/mpv-player/mpv) 开源内核。
 - 部份网盘接口使用了[OpenList](https://github.com/OpenListTeam/OpenList) 驱动。
 - TVBox 爬虫采用了[takagen99](https://github.com/takagen99/Box) 大佬维护的TVBox仓库中部份代码。
+- 海报墙和播控面板借鉴了[飞牛播放器/飞牛TV](https://fnnas.com)。
 
 # 关于
 
