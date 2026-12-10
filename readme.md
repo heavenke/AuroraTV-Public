@@ -60,6 +60,10 @@ Android 5.0+，ARM64/ARM32 架构。
 - TVBox 爬虫采用了[takagen99](https://github.com/takagen99/Box) 大佬维护的TVBox仓库中部份代码。
 - 海报墙和播控面板借鉴了[飞牛播放器/飞牛TV](https://fnnas.com)。
 
+## 交流群组
+
+![https://t.me/aurora_tv_channel](docs/Telegram/tg_channel_qr.png)
+
 # 关于
 
 极光视界主体架构是自行设计, 部份实现由AI辅助开发。
